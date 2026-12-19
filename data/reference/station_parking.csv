@@ -1,0 +1,55 @@
+station,lot,owner,spaces,daily_res,daily_nonres,permit_res,permit_nonres,permit_period,waitlist,notes,source_url,retrieved
+SOUTH ORANGE,1 Second St & Valley St,Municipality,103,2.5,2.5,,,,,$0.25/hr (cost shown = 10 h),https://njtransit.com/station/south-orange-station,2026-12-19
+SOUTH ORANGE,2 Third St & Sloan St,Municipality,139,2.5,2.5,,,,,$0.25/hr; also permits (price not listed),https://njtransit.com/station/south-orange-station,2026-12-19
+SOUTH ORANGE,3 Church St & South Orange Ave,NJ TRANSIT,269,4,4,,,,,daily & permit,https://njtransit.com/station/south-orange-station,2026-12-19
+SOUTH ORANGE,4 Sloan St & Second St,Municipality,13,2.5,2.5,,,,,$0.25/hr,https://njtransit.com/station/south-orange-station,2026-12-19
+MOUNTAIN STATION,1 Meeker Ave & Montrose Ave,NJ TRANSIT,39,,,40,40,month,,permit only,https://www.njtransit.com/station/mountain-station,2026-12-19
+MOUNTAIN STATION,2 Vose Ave & Montrose Ave,NJ TRANSIT,50,4,4,,,,,,https://www.njtransit.com/station/mountain-station,2026-12-19
+MILLBURN,1 Glen Ave & Lackawanna Pl,Municipality,329,,,560,,year,,resident permit only,https://content.njtransit.com/node/23789,2026-12-19
+MILLBURN,5 Essex St & Lackawanna Pl,Municipality,43,,,560,,year,,resident permit only,https://content.njtransit.com/node/23789,2026-12-19
+MILLBURN,4 Essex St & Main St,Municipality,98,,,300,,year,,resident permit only,https://content.njtransit.com/node/23789,2026-12-19
+MILLBURN,3 Glen Ave & Lackawanna Pl,Municipality,118,5,,,,,,non-residents only after 12 PM,https://content.njtransit.com/node/23789,2026-12-19
+SHORT HILLS,1-3 Chatham Rd & Baltusrol Way,Municipality,308,,,560,,year,,resident permit only,https://www.njtransit.com/station/short-hills-station,2026-12-19
+SHORT HILLS,4 Chatham Rd & Woodland Rd,Municipality,29,5,,560,,year,,non-residents only after 12 PM,https://www.njtransit.com/station/short-hills-station,2026-12-19
+MAPLEWOOD,1 Dunnell Rd & Oakview Ave,NJ TRANSIT,58,5,5,,,,,,https://www.njtransit.com/station/maplewood-station,2026-12-19
+MAPLEWOOD,2 Dunnell Rd & Baker St,Municipality,300,,,210,,year,,resident permit only,https://www.njtransit.com/station/maplewood-station,2026-12-19
+MAPLEWOOD,3 Maplewood Ave,Municipality,220,,,210,,year,,resident permit only,https://www.njtransit.com/station/maplewood-station,2026-12-19
+MAPLEWOOD,4 Maplewood Ave & Lenox Pl,NJ TRANSIT,82,5,5,,,,,,https://www.njtransit.com/station/maplewood-station,2026-12-19
+ORANGE,1 Crane St & Lincoln Ave,NJ TRANSIT,97,4,4,180,180,quarter,,,https://www.njtransit.com/station/orange-station,2026-12-19
+ORANGE,2 Tony Galento Plaza,Municipality,10,,,40,60,month,,permit only,https://www.njtransit.com/station/orange-station,2026-12-19
+HIGHLAND AVENUE,1 Scotland Rd & Highland Ave,NJ TRANSIT,31,4,4,120,120,quarter,,,https://www.njtransit.com/station/highland-avenue-station,2026-12-19
+BRICK CHURCH,1 Freeway Dr & Evergreen St,NJ TRANSIT,20,4,4,,,,,,https://www.njtransit.com/station/brick-church-station,2026-12-19
+BRICK CHURCH,2 Halsted St,NJ TRANSIT,93,4,4,60,60,month,,,https://www.njtransit.com/station/brick-church-station,2026-12-19
+SUMMIT,6/7/8/9 Broad St area,Municipality,766,4,,,,month,,non-residents no daily; resident monthly permits,https://www.njtransit.com/station/summit-station,2026-12-19
+SUMMIT,13 Broad St & Summit Ave,Municipality,180,4,10,,,,,,https://www.njtransit.com/station/summit-station,2026-12-19
+SUMMIT,14 Summit Ave & Union Pl,NJ TRANSIT,36,10,10,,,,,,https://www.njtransit.com/station/summit-station,2026-12-19
+CHATHAM,1 Railroad Plaza North,Municipality,297,5,5.5,425,,year,,,https://www.njtransit.com/station/chatham-station,2026-12-19
+CHATHAM,2 Railroad Plaza South,Municipality,115,5,5.5,425,,year,,,https://www.njtransit.com/station/chatham-station,2026-12-19
+MADISON,1 Kings Rd,NJ TRANSIT,73,7,7,,,,,,https://www.njtransit.com/station/madison-station,2026-12-19
+MADISON,2 Prospect St & Kings Rd,Municipality,143,,,425,,year,,resident permit only,https://www.njtransit.com/station/madison-station,2026-12-19
+MADISON,3 Prospect St & Kings Rd,Municipality,207,7,7,425,,year,,,https://www.njtransit.com/station/madison-station,2026-12-19
+CONVENT STATION,1 Convent Rd & Old Turnpike Rd,Municipality,278,3,3,300,600,year,,,https://www.njtransit.com/station/convent-station,2026-12-19
+CONVENT STATION,2 Old Turnpike Rd,Municipality,81,3,3,,,,,,https://www.njtransit.com/station/convent-station,2026-12-19
+CONVENT STATION,3 Convent Rd,Municipality,115,,,300,,year,,resident permit only,https://www.njtransit.com/station/convent-station,2026-12-19
+CONVENT STATION,4 Convent Rd,Private,125,3,3,300,600,year,,,https://www.njtransit.com/station/convent-station,2026-12-19
+MORRISTOWN,1 Morris St,NJ TRANSIT,63,7,7,120,120,month,,reserved permit,https://www.njtransit.com/station/morristown-station,2026-12-19
+MORRISTOWN,2 10 Lafayette Ave,NJ TRANSIT,415,7,7,120,120,month,,,https://www.njtransit.com/station/morristown-station,2026-12-19
+NEWARK PENN STATION,1 160 Edison Pl,Edison Properties,408,,,253,253,month,,daily rate not listed,https://www.njtransit.com/station/newark-penn-station,2026-12-19
+NEWARK PENN STATION,2 986 Raymond Blvd,Edison Properties,410,,,293,293,month,,daily rate not listed,https://www.njtransit.com/station/newark-penn-station,2026-12-19
+BAY STREET,1 Pine St & Bloomfield Ave,Municipality,251,7,7,100,100,month,,,https://www.njtransit.com/station/bay-street-station,2026-12-19
+UPPER MONTCLAIR,1 Bellevue Ave & N Mountain Ave,NJ TRANSIT/Municipality,89,5,5,360,360,6 months,,,https://www.njtransit.com/station/upper-montclair-station,2026-12-19
+UPPER MONTCLAIR,2 Cooper Ave & Valley Rd,Municipality,22,5,5,360,360,6 months,,,https://www.njtransit.com/station/upper-montclair-station,2026-12-19
+MONTCLAIR STATE UNIVERSITY,1 Clove Rd,NJ TRANSIT,1566,4.99,4.99,64.99,64.99,month,,,https://www.njtransit.com/station/montclair-state-university-station,2026-12-19
+WESTFIELD,3 South Ave & Summit Ave,NJ TRANSIT/Municipality,479,5,5,540,,year,,,https://www.njtransit.com/station/westfield-station,2026-12-19
+WESTFIELD,3/6/9 resident lots,Municipality,217,,,636,,year,,resident permit only,https://www.njtransit.com/station/westfield-station,2026-12-19
+WESTFIELD,6 Watterson St,Municipality,11,6,6,,,,,,https://www.njtransit.com/station/westfield-station,2026-12-19
+CRANFORD,1 South Ave & High St,NJ TRANSIT,163,,,600,600,year,,permit only,https://www.njtransit.com/station/cranford-station,2026-12-19
+CRANFORD,2 garage South Ave W,Municipality,163,5,5,,,,,$0.50/hr (cost shown = 10 h),https://www.njtransit.com/station/cranford-station,2026-12-19
+CRANFORD,4 Chestnut Ave & High St,Municipality,78,6,6,,,,,,https://www.njtransit.com/station/cranford-station,2026-12-19
+METROPARK,1-2 decks Middlesex Tpk & Wood Ave,NJ TRANSIT,3556,10,10,140,140,month,,,https://www.njtransit.com/station/metropark-station,2026-12-19
+PRINCETON JUNCTION,1-8 Vaughn Dr / Wallace Ave / Station Dr,NJ TRANSIT/Municipality,4118,12,12,504,504,quarter,,lots 4 and 8: cheaper resident permits,https://www.njtransit.com/station/princeton-junction-station,2026-12-19
+RIDGEWOOD,1 Garber Square,Municipality,110,5,,750,,year,,non-residents no parking 6AM-6PM Mon-Sat; $0.50/hr,https://www.njtransit.com/station/ridgewood-station,2026-12-19
+SECAUCUS JUNCTION,1-2 New County Rd,Edison Properties,1482,,,433,433,month,,daily rate on operator website,https://www.njtransit.com/station/secaucus-junction-station,2026-12-19
+NEW PROVIDENCE,1 Springfield Ave & Pittsford Way,Municipality,119,,,325,,year,,resident permit only,https://www.njtransit.com/station/new-providence-station,2026-12-19
+MURRAY HILL,1 Southgate Rd & Foley Pl,Municipality,178,,,250,,year,,New Providence residents only,https://www.njtransit.com/station/murray-hill-station,2026-12-19
+MURRAY HILL,2 Floral Ave,Municipality,41,5,5,,,,,,https://www.njtransit.com/station/murray-hill-station,2026-12-19

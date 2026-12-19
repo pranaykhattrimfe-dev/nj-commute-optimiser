@@ -1,0 +1,2 @@
+address,zip,price,beds,baths,taxes,notes
+1 Example Rd,07039,950000,4,2.5,18000,copy to data/homes.csv and edit
