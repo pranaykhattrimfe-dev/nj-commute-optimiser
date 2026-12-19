@@ -5,7 +5,7 @@ description = "Door-to-door NJ -> Manhattan commute planner (car + walk + NJ Tra
 requires-python = ">=3.11"
 dependencies = ["numpy", "pandas", "pyarrow", "scipy", "shapely", "numba"]
 
-[project.optional-dependencies]
+[dependency-groups]
 dev = ["pytest", "openpyxl"]
 
 [project.scripts]

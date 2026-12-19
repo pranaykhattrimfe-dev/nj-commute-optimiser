@@ -38,3 +38,11 @@ def test_footpath_transfer():
 def test_egress_without_riding():
     best, s, *_ = run([(0, 0, 100, 1, 200)], 2, [0, I], [50, I])
     assert (best, s) == (50, 0)
+
+
+def test_footpath_relaxed_even_when_stop_already_reached_on_foot():
+    # stop 1 is reached on foot at 150 (via stop 3's footpath); the ride also gets there at 200.
+    # Stop 2 is only a footpath away from stop 1, so the ride's arrival must still be relaxed.
+    conns = [(0, 3, 50, 4, 90), (1, 0, 100, 1, 200)]
+    best, *_ = run(conns, 5, [0, I, I, 0, I], [I, I, 0, I, I], footpaths=[(1, 2, 30), (4, 1, 0)])
+    assert best == 200 + 30 + 60

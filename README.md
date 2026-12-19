@@ -7,14 +7,14 @@ and the NYC subway**, and the tool sweeps departure times to find the best one.
 ## Quick start
 
 ```bash
-pip install -e ".[dev]"
-python -m njcommute fetch            # Overture Maps roads, NJ towns, address points -> data/build/ (~700 MB)
-python -m njcommute build            # road graph, commute.db (GTFS from data/gtfs/), station parking
-python -m njcommute route "47 Eastbrook Ter, 07039" "1345 6th Ave"          # morning sweep 6:00-9:30
-python -m njcommute route "47 Eastbrook Ter, 07039" "1345 6th Ave" --pm     # evening, office -> home
-python -m njcommute sweep-towns --to "1345 6th Ave"   # every NJ municipality -> commute_summary view
-cp data/homes.example.csv data/homes.csv && python -m njcommute sweep-homes --to "1345 6th Ave"
-python -m pytest
+uv sync                                   # Python 3.12 env from uv.lock (includes pytest)
+uv run python -m njcommute fetch          # Overture Maps roads, NJ towns, address points -> data/build/ (~700 MB)
+uv run python -m njcommute build          # road graph, commute.db (GTFS from data/gtfs/), station parking
+uv run python -m njcommute route "47 Eastbrook Ter, 07039" "1345 6th Ave"        # morning sweep 6:00-9:30
+uv run python -m njcommute route "47 Eastbrook Ter, 07039" "1345 6th Ave" --pm   # evening, office -> home
+uv run python -m njcommute sweep-towns --to "1345 6th Ave"   # every NJ municipality -> commute_summary view
+cp data/homes.example.csv data/homes.csv && uv run python -m njcommute sweep-homes --to "1345 6th Ave"
+uv run pytest
 ```
 
 Places are an address (ZIP optional), `lat,lon`, or `penn`. Use `--parking known` to allow only

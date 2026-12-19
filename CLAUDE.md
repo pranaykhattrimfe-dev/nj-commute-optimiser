@@ -12,7 +12,7 @@ mixing car + walk + NJ Transit + subway; later rank homes by commute + public sc
 - New access modes: subclass `routing.endpoints.Endpoint`; wire it in `commute.py` only.
 - Generated data goes in `data/build/` (git-ignored). `data/homes.csv` is personal (git-ignored).
 - Station parking facts: add rows to `data/reference/station_parking.csv` with source URL and date.
-- Run `python -m pytest` after changes.
+- Use uv: `uv sync`, `uv run ...`. Run `uv run pytest` after changes.
 
 ## Open work
 1. Schools: NJ School Performance Reports (nj.gov/education/spr) -> tables + ranking.

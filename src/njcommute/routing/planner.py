@@ -69,13 +69,11 @@ class Planner:
                                          tt.fp_ptr, tt.fp_to, tt.fp_s, E, i0, RULES.min_transfer_s, RULES.horizon_s)
         if s < 0: return None
         end, legs = s, []
-        while True:
-            if pw[s] >= 0: s = pw[s]; continue
-            if pa[s] >= 0:
-                b, a = pb[s], pa[s]
-                legs.append(Leg(tt.trip_label[tt.c_trip[a]], tt.name[tt.c_frm[b]], tt.name[s], int(tt.c_dep[b]), int(tt.c_arr[a])))
-                s = tt.c_frm[b]; continue
-            break
+        while pa[s] >= 0:                      # walk back ride by ride (walks are implicit)
+            b, a = pb[s], pa[s]
+            legs.append(Leg(tt.trip_label[tt.c_trip[a]], tt.name[tt.c_frm[b]], tt.name[tt.c_to[a]],
+                            int(tt.c_dep[b]), int(tt.c_arr[a])))
+            s = tt.c_frm[b]
         legs.reverse()
         leave = max(int(legs[0].dep - acc.seconds[s]) if legs else t0, t0)
         # describe the last stretch from where you get off (it may include a walk to another stop)

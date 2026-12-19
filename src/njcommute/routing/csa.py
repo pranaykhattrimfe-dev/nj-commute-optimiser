@@ -9,7 +9,8 @@ INF = 2**31 - 1
 def scan(c_dep, c_arr, c_frm, c_to, c_trip, n_trips, T0, fp_ptr, fp_to, fp_s, egress, i0, min_x, horizon):
     """T0[stop]: earliest time at each stop before riding (INF = unreachable).
     egress[stop]: seconds from stop to destination (INF = not an exit).
-    Returns (best arrival, exit stop, T, board-connection, alight-connection, walked-from stop)."""
+    Returns (best arrival, exit stop, T, board-connection, alight-connection, walked-from stop).
+    A stop labelled by walking keeps the ride (board/alight connections) that preceded the walk."""
     n = T0.shape[0]
     T = T0.copy(); rode = np.zeros(n, np.int8)
     p_board = np.full(n, -1, np.int64); p_alight = np.full(n, -1, np.int64); p_walk = np.full(n, -1, np.int64)
@@ -30,9 +31,11 @@ def scan(c_dep, c_arr, c_frm, c_to, c_trip, n_trips, T0, fp_ptr, fp_to, fp_s, eg
         if a < T[t]:
             T[t] = a; rode[t] = 1; p_board[t] = board[tr]; p_alight[t] = k; p_walk[t] = -1
             if egress[t] < INF and a + egress[t] < best: best = a + egress[t]; best_s = t
-            for j in range(fp_ptr[t], fp_ptr[t + 1]):
-                o = fp_to[j]; w = a + fp_s[j] + min_x
-                if w < T[o]:
-                    T[o] = w; rode[o] = 0; p_walk[o] = t; p_board[o] = -1; p_alight[o] = -1
-                    if egress[o] < INF and w + egress[o] < best: best = w + egress[o]; best_s = o
+        # Relax footpaths from every arrival, even one that didn't improve T[t]: t may hold an
+        # equal-or-earlier *walking* label, and footpaths are not transitive.
+        for j in range(fp_ptr[t], fp_ptr[t + 1]):
+            o = fp_to[j]; w = a + fp_s[j] + min_x
+            if w < T[o]:
+                T[o] = w; rode[o] = 0; p_walk[o] = t; p_board[o] = board[tr]; p_alight[o] = k
+                if egress[o] < INF and w + egress[o] < best: best = w + egress[o]; best_s = o
     return best, best_s, T, p_board, p_alight, p_walk
